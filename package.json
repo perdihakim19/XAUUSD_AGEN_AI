@@ -1,0 +1,22 @@
+{
+  "name": "xauusd-trading-bot",
+  "version": "1.0.0",
+  "description": "XAUUSD (Gold) Trading Bot - Hourly Signal Generator with Groq AI",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": ["trading", "bot", "xauusd", "gold", "groq", "ai"],
+  "author": "Perdiansyah",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1",
+    "groq-sdk": "^0.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
